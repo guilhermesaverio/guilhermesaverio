@@ -2,7 +2,7 @@
 
 - 💻 Desenvolvedor .NET 
 - 🎓 Análise e Desenvolvimento de Sistemas 
-- 🛠️ Atualmente trabalho como técnico de suporte em TI
+- 🛠️ Trabalho como Técnico de Suporte em TI
 
 ***
 
