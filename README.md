@@ -1,6 +1,6 @@
 # Olá! Eu sou o Guilherme Savério
 
-- 💻 Desenvolvedor .NET em formação
+- 💻 Desenvolvedor .NET 
 - 🎓 Análise e Desenvolvimento de Sistemas 
 - 🛠️ Trabalho com suporte técnico, redes e servidores
 
