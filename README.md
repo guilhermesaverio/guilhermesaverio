@@ -1,8 +1,7 @@
-<h1 align="center">Olá! Eu sou Guilherme Savério</h1>
+# Olá! Eu sou o Guilherme Savério
 
-###
-<h4>👨‍💻 Analista em Desenvolvimento de Sistemas.</h4>
-<h4>💡Desenvolvedor Full Stack.</h4>
+Desenvolvedor .NET em formação, formado em Análise e Desenvolvimento
+de Sistemas pela FAI. Trabalho com suporte técnico, redes e servidores.
 
 ***
 
