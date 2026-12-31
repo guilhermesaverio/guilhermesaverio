@@ -1,15 +1,25 @@
 # Olá! Eu sou o Guilherme Savério
 
-Desenvolvedor .NET em formação, formado em Análise e Desenvolvimento
-de Sistemas pela FAI. Trabalho com suporte técnico, redes e servidores.
+- 💻 Desenvolvedor .NET em formação
+- 🎓 Análise e Desenvolvimento de Sistemas 
+- 🛠️ Trabalho com suporte técnico, redes e servidores
 
 ***
 
 
 ###
-<div align="center">
-   <br>
-  <img src="https://streak-stats.demolab.com?user=guilhermesaverio&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
+<div>
+  <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c%23.png" alt="C#" title="C#" />
+  &nbsp;&nbsp;&nbsp;
+  <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/_net_core.png" alt=".NET Core" title=".NET Core" />
+  &nbsp;&nbsp;&nbsp;
+  <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/react.png" alt="React" title="React" />
+  &nbsp;&nbsp;&nbsp;
+  <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/typescript.png" alt="TypeScript" title="TypeScript" />
+  &nbsp;&nbsp;&nbsp;
+  <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mssql.png" alt="SQL Server" title="SQL Server" />
+  &nbsp;&nbsp;&nbsp;
+  <img height="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/claude_code.png" alt="Claude Code" title="Claude Code" />
 </div>
 
 ###
