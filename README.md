@@ -1,7 +1,7 @@
 <h1 align="center">Olá! Eu sou Guilherme Savério</h1>
 
 ###
-<h4>👨‍💻 Analista em Desenvolvimento de Sistema.</h4>
+<h4>👨‍💻 Analista em Desenvolvimento de Sistemas.</h4>
 <h4>💡Desenvolvedor Full Stack.</h4>
 
 ***
